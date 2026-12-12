@@ -1,0 +1,17 @@
+# Third-party software notices
+
+## Mozilla PDF.js
+
+- Upstream version: **6.3.289**
+- Publisher: Mozilla Foundation and contributors
+- License: **Apache License 2.0**
+- Project/source: https://github.com/mozilla/pdf.js
+- Official distribution: https://github.com/mozilla/pdf.js/releases/download/v6.3.289/pdfjs-6.3.289-dist.zip
+- Source release: https://github.com/mozilla/pdf.js/archive/refs/tags/v6.3.289.zip
+- Original copyright and license notice: `assets/vendor/pdfjs-6.3.289/LICENSE`
+- Bundled distribution modules and their source maps: `assets/vendor/pdfjs-6.3.289/build/`
+- Local CMaps, ICC profiles, standard fonts and WASM support files, including the upstream notices: `assets/vendor/pdfjs-6.3.289/web/`
+
+These files are redistributed unchanged from the version-pinned upstream release.
+They are installed as part of the WordPress plugin package and are **not**
+downloaded or executed from a remote CDN at runtime.
