@@ -4,7 +4,7 @@ Tags: pdf archive, document library, pdf viewer, publications, document search
 Requires at least: 6.8
 Requires PHP: 8.1
 Tested up to: 7.1
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,11 @@ Yes. The editions are designed to preserve shared archive data. Only one edition
 
 == Changelog ==
 
+= 0.1.1 =
+* Add the standard WordPress.org plugin details popup link when WordPress does not provide it automatically.
+* Add a direct PDF Archive PRO product link to the installed plugin metadata.
+* No changes to PDF archives, document data, frontend display or search behavior.
+
 = 0.1.0 =
 * Initial FREE release with unlimited PDF documents, manual covers and optional document dates.
 * Basic metadata search, category and year filters, pagination and responsive Cards View.
@@ -103,6 +108,9 @@ Yes. The editions are designed to preserve shared archive data. Only one edition
 * Use the unique `[studio_digital_pdfarchive]` shortcode; legacy generic aliases are not registered.
 
 == Upgrade Notice ==
+
+= 0.1.1 =
+Adds plugin details and a link to the separate PRO product. Archive functionality is unchanged.
 
 = 0.1.0 =
 Initial public release of Studio Digital PDF Archive FREE.

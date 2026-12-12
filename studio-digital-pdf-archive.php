@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Studio Digital PDF Archive
  * Description: Organize, search, filter and display PDF documents in a responsive archive. Includes a built-in PDF reader and manual cover images.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Requires at least: 6.8
  * Requires PHP: 8.1
  * Author: Studio Digital – Smart Solutions
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 const FILE = __FILE__;
 const DIR = __DIR__ . '/';
 \define( 'STUDIO_DIGITAL_PDFARCHIVE_FREE_URL', plugin_dir_url( __FILE__ ) );
@@ -41,6 +41,9 @@ spl_autoload_register(
         }
     }
 );
+
+// Add standard WordPress.org details and the optional PRO link in Plugins metadata.
+PluginDirectoryLinks::register_hooks();
 
 register_activation_hook( FILE, static function (): void {
     if ( defined( 'PASS_FILE' ) ) {
